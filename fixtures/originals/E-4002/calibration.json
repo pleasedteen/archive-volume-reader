@@ -1,0 +1,125 @@
+{
+  "recordId": "CAL-E-4002",
+  "entryId": "E-4002",
+  "title": "粉彩瓷板画·校色（与 E-4001 共用截断块）",
+  "instrument": "X-Rite i1Pro 3 Plus",
+  "illuminant": "D65",
+  "observer": "CIE 1931 2°",
+  "target": "ColorChecker SG / 馆藏色卡",
+  "calibrationDate": "2026-11-02",
+  "operator": "馆藏修复室",
+  "software": "RV-ColorMatch 1.4",
+  "patches": [
+    {
+      "patch": "A1",
+      "Lab": [
+        24.5,
+        28.14,
+        -35.62
+      ],
+      "measuredAt": "2026-11-01T10:00:00+08:00",
+      "deltaE2000": 0.17,
+      "pass": true
+    },
+    {
+      "patch": "B1",
+      "Lab": [
+        41.32,
+        -31.07,
+        -37.62
+      ],
+      "measuredAt": "2026-11-02T10:01:00+08:00",
+      "deltaE2000": 0.937,
+      "pass": true
+    },
+    {
+      "patch": "C1",
+      "Lab": [
+        65.3,
+        -1.38,
+        -10.93
+      ],
+      "measuredAt": "2026-11-03T10:02:00+08:00",
+      "deltaE2000": 0.337,
+      "pass": true
+    },
+    {
+      "patch": "D1",
+      "Lab": [
+        69.83,
+        -18.23,
+        -9.87
+      ],
+      "measuredAt": "2026-11-04T10:03:00+08:00",
+      "deltaE2000": 0.67,
+      "pass": true
+    },
+    {
+      "patch": "E1",
+      "Lab": [
+        46.4,
+        17.38,
+        13.48
+      ],
+      "measuredAt": "2026-11-05T10:04:00+08:00",
+      "deltaE2000": 1.9,
+      "pass": true
+    },
+    {
+      "patch": "F1",
+      "Lab": [
+        40.73,
+        -33.13,
+        14.08
+      ],
+      "measuredAt": "2026-11-06T10:05:00+08:00",
+      "deltaE2000": 1.408,
+      "pass": true
+    },
+    {
+      "patch": "A2",
+      "Lab": [
+        63.88,
+        29.45,
+        0.24
+      ],
+      "measuredAt": "2026-11-07T10:06:00+08:00",
+      "deltaE2000": 0.639,
+      "pass": true
+    },
+    {
+      "patch": "B2",
+      "Lab": [
+        22.85,
+        -31.2,
+        3.49
+      ],
+      "measuredAt": "2026-11-08T10:07:00+08:00",
+      "deltaE2000": 1.804,
+      "pass": true
+    },
+    {
+      "patch": "C2",
+      "Lab": [
+        37.48,
+        -23.3,
+        34.93
+      ],
+      "measuredAt": "2026-11-09T10:08:00+08:00",
+      "deltaE2000": 1.809,
+      "pass": true
+    },
+    {
+      "patch": "D2",
+      "Lab": [
+        77.83,
+        26.23,
+        -5.53
+      ],
+      "measuredAt": "2026-11-10T10:09:00+08:00",
+      "deltaE2000": 0.276,
+      "pass": true
+    }
+  ],
+  "notes": "扫描件与本校色记录成对封存；如块校验失败请停止提取并移交备份管理员。"
+}

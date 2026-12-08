@@ -1,0 +1,21 @@
+{
+  "name": "rv-archive-reader",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local HTTP reading service for sealed volume backups of museum restoration scans and color-calibration records (RV-BAK/1).",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "fixtures": "npm run build && node dist/src/make-fixtures.js",
+    "start": "npm run build && node dist/src/cli.js --root fixtures/library --host 127.0.0.1 --port 18765",
+    "verify": "npm run build && node dist/src/verify.js",
+    "test": "npm run verify"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  }
+}

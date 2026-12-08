@@ -1,0 +1,107 @@
+{
+  "at": "2026-12-08T18:44:27.789Z",
+  "elapsedS": 3.97,
+  "checks": [
+    {
+      "name": "GET /health 返回 ok 与条目数",
+      "ok": true,
+      "detail": "status=200 entries=10 blocks=143"
+    },
+    {
+      "name": "GET /api/entries 返回 10 个目录条目",
+      "ok": true,
+      "detail": "count=10"
+    },
+    {
+      "name": "格式布局：存在跨卷块与截断块",
+      "ok": true,
+      "detail": "blocks=143 crossVolume=20 truncated=1 volumes=22"
+    },
+    {
+      "name": "完好条目 E-1001 成对交付且字节与原件一致",
+      "ok": true,
+      "detail": "23ms / 85224B / scan.tif(80000B,sha/cmp OK), calibration.json(5224B,sha/cmp OK)"
+    },
+    {
+      "name": "完好条目 E-1002 成对交付且字节与原件一致",
+      "ok": true,
+      "detail": "18ms / 53649B / scan.tif(50000B,sha/cmp OK), calibration.json(3649B,sha/cmp OK)"
+    },
+    {
+      "name": "E-2001 长度冲突 → 422 ENTRY_LENGTH_CONFLICT 且带条目编号",
+      "ok": true,
+      "detail": "status=422 code=ENTRY_LENGTH_CONFLICT entryId=E-2001 body=598B"
+    },
+    {
+      "name": "E-2002 与冲突条目共享块但仍完整交付",
+      "ok": true,
+      "detail": "32878B / 9ms"
+    },
+    {
+      "name": "坏校验块连坐：E-3001 → 502 BLOCK_CHECKSUM",
+      "ok": true,
+      "detail": "status=502 code=BLOCK_CHECKSUM"
+    },
+    {
+      "name": "坏校验块连坐：E-3002 → 502 BLOCK_CHECKSUM",
+      "ok": true,
+      "detail": "status=502 code=BLOCK_CHECKSUM"
+    },
+    {
+      "name": "截断块连坐：E-4001 → 502 BLOCK_TRUNCATED",
+      "ok": true,
+      "detail": "status=502 code=BLOCK_TRUNCATED"
+    },
+    {
+      "name": "截断块连坐：E-4002 → 502 BLOCK_TRUNCATED",
+      "ok": true,
+      "detail": "status=502 code=BLOCK_TRUNCATED"
+    },
+    {
+      "name": "未知编号 → 404 ENTRY_NOT_FOUND 且带请求编号",
+      "ok": true,
+      "detail": "status=404 code=ENTRY_NOT_FOUND"
+    },
+    {
+      "name": "故障序列后同进程重读 E-1001 仍成功",
+      "ok": true,
+      "detail": "14ms"
+    },
+    {
+      "name": "并发下 E-BIG-OK 完整交付两个文件且字节=原件",
+      "ok": true,
+      "detail": "scan=256MiB sha=1949679e273ff31f… cmp=OK；耗时 3776ms（并发窗口 3776ms）"
+    },
+    {
+      "name": "并发下 E-BIG-BAD 仅收到带编号错误（无 200/无部分内容）",
+      "ok": true,
+      "detail": "status=422 code=ENTRY_LENGTH_CONFLICT entryId=E-BIG-BAD body=371B"
+    },
+    {
+      "name": "服务进程峰值 RSS ≤ 160 MiB（并发窗口采样峰值 101.7 MiB，VmHWM 101.7 MiB，全程采样峰值 101.7 MiB）",
+      "ok": true,
+      "detail": "限制 160.0 MiB，采样间隔 20ms，pid=3533"
+    },
+    {
+      "name": "并发大读后服务进程健康",
+      "ok": true,
+      "detail": "rss=96.1MiB"
+    },
+    {
+      "name": "并发大读后仍可读取其他完好条目 E-1002",
+      "ok": true,
+      "detail": "16ms"
+    }
+  ],
+  "passed": 18,
+  "failed": 0,
+  "rss": {
+    "limitMiB": 160,
+    "phasePeakSampleMiB": 101.72,
+    "vmHwmMiB": 101.72,
+    "overallPeakSampleMiB": 101.72,
+    "sampleIntervalMs": 20,
+    "pid": 3533
+  },
+  "result": "PASS"
+}

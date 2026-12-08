@@ -1,0 +1,114 @@
+{
+  "format": "rv-catalog/1",
+  "formatVersion": 1,
+  "backupId": "library-fixture-2026-12",
+  "generatedBy": "src/make-fixtures.ts",
+  "maxBlockUncompressed": 4194304,
+  "volumeMaxBytes": 262144,
+  "volumes": [
+    "volumes/vol-0000.bin",
+    "volumes/vol-0001.bin",
+    "volumes/vol-0002.bin",
+    "volumes/vol-0003.bin",
+    "volumes/vol-0004.bin",
+    "volumes/vol-0005.bin",
+    "volumes/vol-0006.bin",
+    "volumes/vol-0007.bin",
+    "volumes/vol-0008.bin",
+    "volumes/vol-0009.bin",
+    "volumes/vol-0010.bin",
+    "volumes/vol-0011.bin",
+    "volumes/vol-0012.bin",
+    "volumes/vol-0013.bin",
+    "volumes/vol-0014.bin",
+    "volumes/vol-0015.bin",
+    "volumes/vol-0016.bin",
+    "volumes/vol-0017.bin",
+    "volumes/vol-0018.bin",
+    "volumes/vol-0019.bin",
+    "volumes/vol-0020.bin",
+    "volumes/vol-0021.bin"
+  ],
+  "entries": [
+    {
+      "id": "E-BIG-OK",
+      "title": "大型馆藏扫描件（完好，256 MiB）",
+      "range": {
+        "offset": 0,
+        "length": 268455031
+      }
+    },
+    {
+      "id": "E-BIG-BAD",
+      "title": "大型馆藏扫描件（末尾长度记录损坏，256 MiB）",
+      "range": {
+        "offset": 268455031,
+        "length": 268455075
+      }
+    },
+    {
+      "id": "E-1001",
+      "title": "青花缠枝莲纹盘·原始扫描",
+      "range": {
+        "offset": 536910106,
+        "length": 85374
+      }
+    },
+    {
+      "id": "E-1002",
+      "title": "青花缠枝莲纹盘·校色复核（相邻共享块）",
+      "range": {
+        "offset": 536995480,
+        "length": 53799
+      }
+    },
+    {
+      "id": "E-2001",
+      "title": "釉里红玉壶春瓶（内部文件长度与目录冲突）",
+      "range": {
+        "offset": 537049279,
+        "length": 43023
+      }
+    },
+    {
+      "id": "E-2002",
+      "title": "釉里红玉壶春瓶·校色记录（与 E-2001 共享块但完好）",
+      "range": {
+        "offset": 537092302,
+        "length": 33028
+      }
+    },
+    {
+      "id": "E-3001",
+      "title": "斗彩鸡缸杯·扫描（依赖校验失败块）",
+      "range": {
+        "offset": 537125330,
+        "length": 44197
+      }
+    },
+    {
+      "id": "E-3002",
+      "title": "斗彩鸡缸杯·校色（与 E-3001 共用坏块）",
+      "range": {
+        "offset": 537169527,
+        "length": 54198
+      }
+    },
+    {
+      "id": "E-4001",
+      "title": "粉彩瓷板画·扫描（依赖被截断块）",
+      "range": {
+        "offset": 537223725,
+        "length": 70583
+      }
+    },
+    {
+      "id": "E-4002",
+      "title": "粉彩瓷板画·校色（与 E-4001 共用截断块）",
+      "range": {
+        "offset": 537294308,
+        "length": 22618
+      }
+    }
+  ]
+}

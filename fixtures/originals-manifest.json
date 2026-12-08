@@ -1,0 +1,187 @@
+{
+  "format": "rv-original-manifest/1",
+  "bigScanSize": 268435456,
+  "smallBlock": 32768,
+  "entries": {
+    "E-BIG-OK": {
+      "title": "大型馆藏扫描件（完好，256 MiB）",
+      "role": "ok",
+      "files": [
+        {
+          "name": "scan.tif",
+          "path": "fixtures/originals/E-BIG-OK/scan.tif",
+          "size": 268435456,
+          "sha256": "1949679e273ff31f4ba4e110357653e6d5804b1b3099bea0467bad0b1c761e9d"
+        },
+        {
+          "name": "calibration.json",
+          "path": "fixtures/originals/E-BIG-OK/calibration.json",
+          "size": 19423,
+          "sha256": "78d6913b36e30713375b74f77ac3c3fd7e188d00ce6220dd0a63804d3318e055"
+        }
+      ]
+    },
+    "E-BIG-BAD": {
+      "title": "大型馆藏扫描件（末尾长度记录损坏，256 MiB）",
+      "role": "length-conflict-tail",
+      "files": [
+        {
+          "name": "scan.tif",
+          "path": "fixtures/originals/E-BIG-BAD/scan.tif",
+          "size": 268435456,
+          "sha256": "46ef34a4e0ee738144f1eda363a8f6df33c17af3e4e03dee1b825f3f5be44fbe"
+        },
+        {
+          "name": "calibration.json",
+          "path": "fixtures/originals/E-BIG-BAD/calibration.json",
+          "size": 19466,
+          "sha256": "ac92376ade6ea066b7bc47a56f4fab515ff1fce91b7c67eee7fc471b9db8ef10"
+        }
+      ]
+    },
+    "E-1001": {
+      "title": "青花缠枝莲纹盘·原始扫描",
+      "role": "ok",
+      "files": [
+        {
+          "name": "scan.tif",
+          "path": "fixtures/originals/E-1001/scan.tif",
+          "size": 80000,
+          "sha256": "1666b74633a05e212ab90506ad374f82ffa397cb080b94e8ff2e111feae0866e"
+        },
+        {
+          "name": "calibration.json",
+          "path": "fixtures/originals/E-1001/calibration.json",
+          "size": 5224,
+          "sha256": "5dc65c6800bee0c49ef844080c0178092f09a0a7d40ddfcb49f8b1ca3ffe653f"
+        }
+      ]
+    },
+    "E-1002": {
+      "title": "青花缠枝莲纹盘·校色复核（相邻共享块）",
+      "role": "ok",
+      "files": [
+        {
+          "name": "scan.tif",
+          "path": "fixtures/originals/E-1002/scan.tif",
+          "size": 50000,
+          "sha256": "401eaaa6e7bd94493f6b43ae0a192d0de45cec0123998d192930800cdcace5c5"
+        },
+        {
+          "name": "calibration.json",
+          "path": "fixtures/originals/E-1002/calibration.json",
+          "size": 3649,
+          "sha256": "8673d4765ce4956d49dc58694a39d90de92399ff27d90baab27c19da63ae1aff"
+        }
+      ]
+    },
+    "E-2001": {
+      "title": "釉里红玉壶春瓶（内部文件长度与目录冲突）",
+      "role": "length-conflict-head",
+      "files": [
+        {
+          "name": "scan.tif",
+          "path": "fixtures/originals/E-2001/scan.tif",
+          "size": 40000,
+          "sha256": "8b847cf448731433b56dce0a0cb1eb831c3690b4b9050cf656fb6f3606ca85af"
+        },
+        {
+          "name": "calibration.json",
+          "path": "fixtures/originals/E-2001/calibration.json",
+          "size": 2873,
+          "sha256": "b755c75834fe0f7949497b44506d1b0abbd432ec2092f0190404dd76aaf8c8da"
+        }
+      ]
+    },
+    "E-2002": {
+      "title": "釉里红玉壶春瓶·校色记录（与 E-2001 共享块但完好）",
+      "role": "ok",
+      "files": [
+        {
+          "name": "scan.tif",
+          "path": "fixtures/originals/E-2002/scan.tif",
+          "size": 30000,
+          "sha256": "f43a35828f6e3bab9f6981513f5b351675da51ca3c3a18d5795d87942d4d13e9"
+        },
+        {
+          "name": "calibration.json",
+          "path": "fixtures/originals/E-2002/calibration.json",
+          "size": 2878,
+          "sha256": "9ceffc0a5515a6a2c5fe6a49a332a3b6e3e1210a5746b48abc9b75437045ed07"
+        }
+      ]
+    },
+    "E-3001": {
+      "title": "斗彩鸡缸杯·扫描（依赖校验失败块）",
+      "role": "checksum-shared",
+      "files": [
+        {
+          "name": "scan.tif",
+          "path": "fixtures/originals/E-3001/scan.tif",
+          "size": 40000,
+          "sha256": "0edded6e14b5128b2d42dbb492763bce9fccc9374f8922facbdfb05882f04316"
+        },
+        {
+          "name": "calibration.json",
+          "path": "fixtures/originals/E-3001/calibration.json",
+          "size": 4047,
+          "sha256": "be313bf32c588e79e71873464958ef45b11fb4adac957083440ab93eb144f3dd"
+        }
+      ]
+    },
+    "E-3002": {
+      "title": "斗彩鸡缸杯·校色（与 E-3001 共用坏块）",
+      "role": "checksum-shared",
+      "files": [
+        {
+          "name": "scan.tif",
+          "path": "fixtures/originals/E-3002/scan.tif",
+          "size": 50000,
+          "sha256": "19a378f83c579670ae8dfcbb8174ed2344ec02afd1775f324714342852537e2f"
+        },
+        {
+          "name": "calibration.json",
+          "path": "fixtures/originals/E-3002/calibration.json",
+          "size": 4048,
+          "sha256": "16a9502e81114337ac671c02da7c5466bb34d1a554a00bc03880b3eba41c0ca0"
+        }
+      ]
+    },
+    "E-4001": {
+      "title": "粉彩瓷板画·扫描（依赖被截断块）",
+      "role": "truncated-shared",
+      "files": [
+        {
+          "name": "scan.tif",
+          "path": "fixtures/originals/E-4001/scan.tif",
+          "size": 66000,
+          "sha256": "b113d8143c58d24c1ea3ecee7e732210db937acfb91929efae766357e1f571db"
+        },
+        {
+          "name": "calibration.json",
+          "path": "fixtures/originals/E-4001/calibration.json",
+          "size": 4433,
+          "sha256": "8d2bd6772760aebd1f8f942d0e7609b5e31561c5e6910b33e896a154d1a546d8"
+        }
+      ]
+    },
+    "E-4002": {
+      "title": "粉彩瓷板画·校色（与 E-4001 共用截断块）",
+      "role": "truncated-shared",
+      "files": [
+        {
+          "name": "scan.tif",
+          "path": "fixtures/originals/E-4002/scan.tif",
+          "size": 20000,
+          "sha256": "b39677ab5ec2dacf5186d26861a3f066137fff1c08255baecb6011e2a7d8804a"
+        },
+        {
+          "name": "calibration.json",
+          "path": "fixtures/originals/E-4002/calibration.json",
+          "size": 2468,
+          "sha256": "27e9952504516525b013cce97bce1aca7c634aaa7a1fe45371a7d033207d9d1e"
+        }
+      ]
+    }
+  }
+}
